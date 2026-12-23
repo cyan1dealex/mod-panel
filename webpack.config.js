@@ -2,7 +2,7 @@ const path = require('path');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
 
 module.exports = {
-  entry: './src/index.jsx',
+  entry: './src/index.js',
   output: {
     publicPath: '/',
     path: path.resolve(__dirname, 'dist'),
@@ -26,23 +26,22 @@ module.exports = {
         use: 'babel-loader',
       },
       {
-        test: /\.css$/,
-        use: [
-          'style-loader',
-          {
-            loader: 'css-loader',
-            options: {
-              modules: {
-                auto: true,
-                namedExport: false,
-              },
-            },
+        test: /\.(js|jsx)$/,
+        exclude: /node_modules/,
+        use: {
+          loader: 'babel-loader',
+          options: {
+            presets: [
+              ['@babel/preset-env', { modules: 'commonjs' }],
+              ['@babel/preset-react', { runtime: 'automatic' }],
+            ],
           },
-        ],
+        },
       },
     ],
   },
   resolve: {
     extensions: ['.js', '.jsx'],
+    alias: { '@': path.resolve(__dirname, 'src') },
   },
 };
