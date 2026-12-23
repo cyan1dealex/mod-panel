@@ -1,0 +1,24 @@
+.header {
+  grid-area: header;
+  height: var(--header-height);
+  background-color: var(--color-surface);
+  padding-inline: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.search {
+  border: var(--border);
+  border-radius: var(--border-radius-small);
+  padding-block: 4px;
+  padding-inline: 12px;
+}
+
+.profile {
+  border: var(--border);
+  border-radius: var(--border-radius-small);
+  background-color: var(--color-surface-elevated);
+  padding-block: 4px;
+  padding-inline: 12px;
+}

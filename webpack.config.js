@@ -17,6 +17,8 @@ module.exports = {
   devServer: {
     port: 3000,
     open: true,
+    hot: true,
+    watchFiles: ['src/**/*'],
   },
   module: {
     rules: [
@@ -37,6 +39,22 @@ module.exports = {
             ],
           },
         },
+      },
+      {
+        test: /\.css$/,
+        use: [
+          'style-loader',
+          {
+            loader: 'css-loader',
+            options: {
+              esModule: false,
+              modules: {
+                auto: true,
+                namedExport: false,
+              },
+            },
+          },
+        ],
       },
     ],
   },

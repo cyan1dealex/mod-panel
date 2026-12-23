@@ -1,0 +1,14 @@
+.layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: var(--sidebar-width) 1fr;
+  grid-template-rows: var(--header-height) 1fr;
+  grid-template-areas:
+    'sidebar header'
+    'sidebar main';
+}
+
+.main {
+  grid-area: main;
+  padding: 24px;
+}

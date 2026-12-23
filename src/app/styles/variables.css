@@ -1,0 +1,23 @@
+:root {
+  --color-bg: #e5e8eb;
+  --color-surface: #ffffff;
+  --color-surface-elevated: #e0eaef;
+  --color-border: #e2e8f0;
+
+  --color-text: #0f172a;
+  --color-text-muted: #64748b;
+
+  --border-color: #64748b;
+  --border: 2px solid var(--border-color);
+  --border-radius-small: 4px;
+
+  --color-accent: #eb2525;
+
+  --font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+
+  --header-height: 60px;
+  --sidebar-width: 240px;
+}
