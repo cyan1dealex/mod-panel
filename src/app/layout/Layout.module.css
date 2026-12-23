@@ -12,9 +12,3 @@
   grid-area: main;
   padding: 12px;
 }
-
-.postsList {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}

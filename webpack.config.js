@@ -19,6 +19,7 @@ module.exports = {
     open: true,
     hot: true,
     watchFiles: ['src/**/*'],
+    historyApiFallback: true,
   },
   module: {
     rules: [
