@@ -1,14 +1,31 @@
+import { Link, NavLink } from 'react-router-dom';
 import styles from './Sidebar.module.css';
 
-export function Sidebar() {
+const navItems = [
+  { to: '/', label: 'Dashboard', end: true },
+  { to: '/posts', label: 'Queue' },
+];
+
+export const Sidebar = () => {
   return (
     <aside className={styles.sidebar}>
+      <Link to="/" className={styles.logo}>
+        ModPanel
+      </Link>
       <nav className={styles.nav}>
-        <button className={styles.link}>Dashboard</button>
-        <button className={`${styles.link} ${styles.active}`}>Queue</button>
-        <button className={styles.link}>Approved</button>
-        <button className={styles.link}>Rejected</button>
+        {navItems.map(({ to, label, end }) => (
+          <NavLink
+            key={to}
+            to={to}
+            end={end}
+            className={({ isActive }) =>
+              isActive ? `${styles.link} ${styles.active}` : styles.link
+            }
+          >
+            {label}
+          </NavLink>
+        ))}
       </nav>
     </aside>
   );
-}
+};

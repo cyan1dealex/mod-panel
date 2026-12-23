@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 import styles from './PostCard.module.css';
 
 const STATUS_LABELS = {
@@ -28,7 +30,12 @@ export const PostCard = ({ post, actions }) => {
         </span>
       </div>
 
-      <h3 className={styles.title}>{post.title}</h3>
+      <h3 className={styles.title}>
+        <Link to={`/posts/${post.id}`} className={styles.titleLink}>
+          {post.title}
+        </Link>
+      </h3>
+
       <p className={styles.body}>{post.body}</p>
 
       <div className={styles.footer}>

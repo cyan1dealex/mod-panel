@@ -1,8 +1,8 @@
 import { PostCard, mockPosts } from '@/entities/post';
 
-import styles from "./QueuePage.module.css"
+import styles from './PostsPage.module.css';
 
-export const QueuePage = () => {
+export const PostsPage = () => {
   return (
     <div className={styles.postsList}>
       {mockPosts.map((post) => (

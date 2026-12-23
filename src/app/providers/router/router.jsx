@@ -1,8 +1,9 @@
 import { createBrowserRouter } from 'react-router-dom';
 import { Layout } from '@/app/layout/Layout';
 import { DashboardPage } from '@/pages/dashboard';
-import { QueuePage } from '@/pages/queue';
+import { PostsPage } from '@/pages/posts';
 import { PostDetailPage } from '@/pages/post-detail';
+import { NotFoundPage } from '@/pages/not-found';
 
 export const router = createBrowserRouter([
   {
@@ -10,8 +11,9 @@ export const router = createBrowserRouter([
     element: <Layout />,
     children: [
       { index: true, element: <DashboardPage /> },
-      { path: 'posts', element: <QueuePage /> },
+      { path: 'posts', element: <PostsPage /> },
       { path: 'posts/:id', element: <PostDetailPage /> },
+      { path: '*', element: <NotFoundPage /> },
     ],
   },
 ]);
