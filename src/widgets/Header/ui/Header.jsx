@@ -1,6 +1,6 @@
 import styles from './Header.module.css';
 
-const Header = () => {
+export const Header = () => {
   return (
     <header className={styles.header}>
       <input className={styles.search} placeholder="Search..." />
@@ -8,5 +8,3 @@ const Header = () => {
     </header>
   );
 };
-
-export default Header;

@@ -2,16 +2,24 @@
   --color-bg: #e5e8eb;
   --color-surface: #ffffff;
   --color-surface-elevated: #e0eaef;
-  --color-border: #e2e8f0;
 
   --color-text: #0f172a;
   --color-text-muted: #64748b;
 
-  --border-color: #64748b;
+  --border-color: #c9cfd7;
   --border: 2px solid var(--border-color);
   --border-radius-small: 4px;
+  --border-radius-medium: 8px;
+  --border-radius-large: 12px;
 
   --color-accent: #eb2525;
+
+  --color-pending: #f59e0b;
+  --color-pending-bg: rgba(245, 158, 11, 0.14);
+  --color-approved: #10b981;
+  --color-approved-bg: rgba(16, 185, 129, 0.14);
+  --color-rejected: #ef4444;
+  --color-rejected-bg: rgba(239, 68, 68, 0.14);
 
   --font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 
