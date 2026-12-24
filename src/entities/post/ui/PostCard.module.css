@@ -94,3 +94,13 @@
   display: flex;
   gap: 8px;
 }
+
+.rejectReason {
+  margin-top: 12px;
+  padding: 8px 12px;
+  background-color: #fff5f5;
+  border-left: 3px solid var(--color-rejected);
+  border-radius: 4px;
+  font-size: 13px;
+  color: #7f1d1d;
+}

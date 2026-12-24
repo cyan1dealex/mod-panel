@@ -8,7 +8,7 @@ const STATUS_LABELS = {
   rejected: 'Rejected',
 };
 
-export const PostCard = ({ post, status, actions }) => {
+export const PostCard = ({ post, status, reason, actions }) => {
   return (
     <article className={styles.card}>
       <div className={styles.header}>
@@ -35,6 +35,12 @@ export const PostCard = ({ post, status, actions }) => {
       </h3>
 
       <p className={styles.body}>{post.body}</p>
+
+      {status === 'rejected' && reason && (
+        <div className={styles.rejectReason}>
+          <strong>Reject reason:</strong> {reason}
+        </div>
+      )}
 
       <div className={styles.footer}>
         <span className={styles.views}>👁 {post.views} views</span>

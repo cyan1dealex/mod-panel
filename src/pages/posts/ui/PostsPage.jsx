@@ -21,9 +21,9 @@ export const PostsPage = () => {
               <PostCard
                 post={post}
                 status={status}
+                reason={reason}
                 actions={<ModerationActions postId={post.id} status={status} />}
               />
-              {reason && <p>Reject reason: {reason}</p>}
             </div>
           );
         })}
