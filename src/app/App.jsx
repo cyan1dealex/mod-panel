@@ -1,8 +1,12 @@
+import { Provider } from 'react-redux';
 import { RouterProvider } from 'react-router-dom';
+import { store } from './providers/store/store';
 import { router } from './providers/router/router';
 
-function App() {
-  return <RouterProvider router={router} />;
-}
-
-export default App;
+export const App = () => {
+  return (
+    <Provider store={store}>
+      <RouterProvider router={router} />
+    </Provider>
+  );
+};

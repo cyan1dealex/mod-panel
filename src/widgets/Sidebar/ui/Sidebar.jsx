@@ -3,7 +3,7 @@ import styles from './Sidebar.module.css';
 
 const navItems = [
   { to: '/', label: 'Dashboard', end: true },
-  { to: '/posts', label: 'Queue' },
+  { to: '/posts', label: 'Posts' },
 ];
 
 export const Sidebar = () => {
