@@ -1,0 +1,52 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  border: var(--border);
+  border-radius: var(--border-radius-medium);
+  background-color: #fff;
+}
+
+.label {
+  font-size: 14px;
+  color: #666;
+}
+
+.value {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.pending {
+  border-color: var(--color-pending);
+  background-color: var(--color-pending-bg);
+}
+
+.approved {
+  border-color: var(--color-approved);
+  background-color: var(--color-approved-bg);
+}
+
+.rejected {
+  border-color: var(--color-rejected);
+  background-color: var(--color-rejected-bg);
+}

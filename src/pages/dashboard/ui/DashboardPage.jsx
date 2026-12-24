@@ -1,41 +1,38 @@
 import { useSelector } from 'react-redux';
 import { mockPosts } from '@/entities/post';
+import styles from './DashboardPage.module.css';
 
 export const DashboardPage = () => {
   const statuses = useSelector((state) => state.moderation.statuses);
 
   const total = mockPosts.length;
-
-  const approved = Object.values(statuses).filter(
-    (s) => s === 'approved',
-  ).length;
-
-  const rejected = Object.values(statuses).filter(
-    (s) => s === 'rejected',
-  ).length;
-  
+  const approved = Object.values(statuses).filter((s) => s === 'approved').length;
+  const rejected = Object.values(statuses).filter((s) => s === 'rejected').length;
   const pending = total - approved - rejected;
 
   return (
-    <div>
-      <h1>Dashboard</h1>
+    <div className={styles.dashboard}>
+      <h1 className={styles.title}>Dashboard</h1>
 
-      <div style={{ display: 'flex', gap: '16px', marginTop: '16px' }}>
-        <div>
-          <h3>Total posts</h3>
-          <p>{total}</p>
+      <div className={styles.grid}>
+        <div className={styles.card}>
+          <span className={styles.label}>Total posts</span>
+          <span className={styles.value}>{total}</span>
         </div>
-        <div>
-          <h3>Pending</h3>
-          <p>{pending}</p>
+
+        <div className={`${styles.card} ${styles.pending}`}>
+          <span className={styles.label}>Pending</span>
+          <span className={styles.value}>{pending}</span>
         </div>
-        <div>
-          <h3>Approved</h3>
-          <p>{approved}</p>
+
+        <div className={`${styles.card} ${styles.approved}`}>
+          <span className={styles.label}>Approved</span>
+          <span className={styles.value}>{approved}</span>
         </div>
-        <div>
-          <h3>Rejected</h3>
-          <p>{rejected}</p>
+
+        <div className={`${styles.card} ${styles.rejected}`}>
+          <span className={styles.label}>Rejected</span>
+          <span className={styles.value}>{rejected}</span>
         </div>
       </div>
     </div>
