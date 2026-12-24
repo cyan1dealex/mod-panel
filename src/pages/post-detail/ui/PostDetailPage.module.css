@@ -1,0 +1,117 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.backLink {
+  color: #555;
+  text-decoration: none;
+  font-size: 14px;
+  width: fit-content;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  border: var(--border);
+  border-radius: var(--border-radius-medium);
+  background-color: #fff;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.metaLeft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: #666;
+}
+
+.tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: #eef2f6;
+  font-size: 12px;
+  color: #334155;
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.pending {
+  color: var(--color-pending);
+  background-color: var(--color-pending-bg);
+}
+
+.approved {
+  color: var(--color-approved);
+  background-color: var(--color-approved-bg);
+}
+
+.rejected {
+    color: var(--color-rejected);
+  background-color: var(--color-rejected-bg);
+}
+
+.title {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.body {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.stats {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: #555;
+}
+
+.rejectReason {
+  padding: 10px 14px;
+  background-color: #fff5f5;
+  border-left: 3px solid var(--color-rejected);
+  border-radius: 4px;
+  font-size: 14px;
+  color: #7f1d1d;
+}
+
+.footer {
+  padding-top: 16px;
+  border-top: var(--border);
+  display: flex;
+  justify-content: flex-end;
+}
