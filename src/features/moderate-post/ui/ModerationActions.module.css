@@ -1,0 +1,35 @@
+.nav {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding-block: 4px;
+  padding-inline: 12px;
+  border: var(--border);
+  border-radius: var(--border-radius-medium);
+  background-color: transparent;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.approve.active {
+  border-color: var(--color-approved);
+  background-color: var(--color-approved-bg);
+}
+
+.reject.active {
+  border-color: var(--color-rejected);
+  background-color: var(--color-rejected-bg);
+}
+
+.reset.active {
+  border-color: var(--color-pending);
+  background-color: var(--color-pending-bg);
+}

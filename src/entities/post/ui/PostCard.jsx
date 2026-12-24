@@ -8,9 +8,7 @@ const STATUS_LABELS = {
   rejected: 'Rejected',
 };
 
-export const PostCard = ({ post, actions }) => {
-  const status = post.status || 'pending';
-
+export const PostCard = ({ post, status, actions }) => {
   return (
     <article className={styles.card}>
       <div className={styles.header}>
