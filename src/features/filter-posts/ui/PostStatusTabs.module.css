@@ -1,0 +1,80 @@
+.tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding-block: 8px;
+  padding-inline: 14px;
+  border: var(--border);
+  border-radius: var(--border-radius-medium);
+  background-color: var(--color-surface);
+  font-family: var(--font-family);
+  font-weight: 500;
+  color: var(--color-text);
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.tab:hover:not(.active) {
+  background-color: var(--color-surface-elevated);
+}
+
+.tab:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+.active {
+  background-color: var(--color-text);
+  border-color: var(--color-text);
+  color: var(--color-surface);
+}
+
+.count {
+  padding: 2px 6px;
+  border-radius: 999px;
+  font-size: 12px;
+  background-color: var(--color-bg);
+  color: var(--color-text-muted);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.active .count {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: var(--color-surface);
+}
+
+.pending.active {
+  background-color: var(--color-pending-bg);
+  border-color: var(--color-pending);
+  color: var(--color-pending);
+}
+
+.approved.active {
+  background-color: var(--color-approved-bg);
+  border-color: var(--color-approved);
+  color: var(--color-approved);
+}
+
+.rejected.active {
+  background-color: var(--color-rejected-bg);
+  border-color: var(--color-rejected);
+  color: var(--color-rejected);
+}
+
+.pending.active .count,
+.approved.active .count,
+.rejected.active .count {
+  background-color: var(--color-surface);
+  color: inherit;
+}

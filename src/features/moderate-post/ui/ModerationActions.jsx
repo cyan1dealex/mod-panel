@@ -25,7 +25,7 @@ export const ModerationActions = ({ postId, status = 'pending' }) => {
     dispatch(
       rejectPost({
         id: postId,
-        reason: trimmedReason || 'Rules violation.',
+        reason: trimmedReason || 'The reason is not specified.',
       })
     );
 

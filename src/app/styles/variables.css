@@ -6,6 +6,9 @@
   --color-text: #0f172a;
   --color-text-muted: #64748b;
 
+  --color-bg-button: #64748b;
+  --color-border-button: #383f49;
+
   --border-color: #c9cfd7;
   --border: 2px solid var(--border-color);
   --border-radius-small: 4px;
