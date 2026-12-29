@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useSelector } from 'react-redux';
 import { useSearchParams } from 'react-router-dom';
-import { PostCard, useGetPostsQuery } from '@/entities/post';
+import { PostCard, PostCardSkeleton, useGetPostsQuery } from '@/entities/post';
 import { ModerationActions } from '@/features/moderate-post';
 import { PostStatusTabs } from '@/features/filter-posts';
 import styles from './PostsPage.module.css';
@@ -77,8 +77,7 @@ export const PostsPage = () => {
 
       <div className={styles.postsList}>
         {isLoading ? (
-          // Array.from({ length: 5 }, (_, i) => <PostCardSkeleton key={i} />)
-          Array.from({ length: 5 }, (_, i) => <p key={i}>Skeleton...</p>)
+          Array.from({ length: 5 }, (_, i) => <PostCardSkeleton key={i} />)
         ) : isError ? (
           <p className={styles.empty}>
             Failed to load posts ({error?.status ?? 'network error'}).

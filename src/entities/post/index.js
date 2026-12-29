@@ -1,5 +1,5 @@
-export { PostCard } from './ui/PostCard';
-export { mockPosts } from './model/mockPosts';
+export { PostCard } from './ui/PostCard/PostCard';
+export { PostCardSkeleton } from './ui/PostCardSkeleton/PostCardSkeleton';
 
 export {
   moderationReducer,
