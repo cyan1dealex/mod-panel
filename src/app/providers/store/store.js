@@ -1,5 +1,6 @@
 import { configureStore } from '@reduxjs/toolkit';
 import { moderationReducer } from '@/entities/post';
+import { baseApi } from '@/shared/api/baseApi';
 
 const STORAGE_KEY = 'mod_panel_moderation';
 
@@ -16,8 +17,13 @@ const loadModerationState = () => {
 export const store = configureStore({
   reducer: {
     moderation: moderationReducer,
+    [baseApi.reducerPath]: baseApi.reducer,
   },
+
   preloadedState: loadModerationState(),
+
+  middleware: (getDefaultMiddleware) =>
+    getDefaultMiddleware().concat(baseApi.middleware),
 });
 
 store.subscribe(() => {
@@ -25,6 +31,6 @@ store.subscribe(() => {
     const state = store.getState();
     localStorage.setItem(STORAGE_KEY, JSON.stringify(state.moderation));
   } catch (error) {
-    console.log(error)
+    console.log(error);
   }
 });

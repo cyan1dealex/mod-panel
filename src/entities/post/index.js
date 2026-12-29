@@ -7,3 +7,5 @@ export {
   rejectPost,
   resetPostStatus,
 } from './model/moderationSlice';
+
+export { useGetPostsQuery, useGetPostByIdQuery } from './api/postsApi';
